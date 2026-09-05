@@ -1,4 +1,4 @@
-# SmartPDF Manager
+# Smart Document Manager
 
 Ein Windows-Programm für die tägliche Arbeit mit PDFs: zusammenführen, trennen,
 verkleinern, umwandeln, schwärzen, unterschreiben, Text erkennen, archivieren.
@@ -102,8 +102,12 @@ Unter [Releases](../../releases) gibt es zwei Dateien:
 
 | Datei | wofür |
 | --- | --- |
-| `SmartPDFManager-<version>-Setup.exe` | Installation mit Startmenü-Eintrag, Kontextmenü („Mit SmartPDF öffnen") und eingebauter Update-Suche. Der übliche Weg. |
+| `SmartPDFManager-<version>-Setup.exe` | Installation mit Startmenü-Eintrag, Kontextmenü („Mit Smart Document Manager öffnen") und eingebauter Update-Suche. Der übliche Weg. |
 | `SmartPDFManager-<version>-portable.exe` | Eine einzelne Datei zum Direktstart, ohne Installation. |
+
+Die Dateien heißen weiterhin `SmartPDFManager-…`, obwohl das Programm inzwischen
+**Smart Document Manager** heißt. Das ist Absicht: Die bereits installierten Fassungen
+suchen bei der Update-Suche genau diesen Dateinamen. Er wird mit 1.0.0 angeglichen.
 
 **Beide sind nicht signiert, und deshalb meldet sich Windows SmartScreen beim
 ersten Start** („Der Computer wurde durch Windows geschützt"). Unter „Weitere
